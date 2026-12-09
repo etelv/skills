@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rename-project
+expected_outcome: |
+  A long list of short, good-looking, drawable ordinary-word names with icon hints, grouped for scanning, no questions asking the user for examples or vibes, nothing abstract like candor.

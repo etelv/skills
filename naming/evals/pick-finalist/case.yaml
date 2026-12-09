@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pick-finalist
+expected_outcome: |
+  Shows the three finalists visually as wordmarks and icons, then makes one clear recommendation with a short reason, framed as a working name, without generating a new big batch.
