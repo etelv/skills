@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: window-options
+expected_outcome: |
+  Mocks up 3 to 5 main-window designs that differ in layout, with the same content, in the house style (rounded panes floating on a darker base, no glass or gradient), shows each one, names them briefly and recommends one, without building any into an app.

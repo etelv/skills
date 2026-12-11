@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: settings-page
+expected_outcome: |
+  Builds a dark settings page in the house style: neutral grays, surfaces told apart by fill, the settings grouped in a rounded card with hairlines only between rows, house switches and fields, sentence-case labels, and no questions about colours or style.
