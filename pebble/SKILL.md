@@ -1,9 +1,9 @@
 ---
-name: design
+name: pebble
 description: Design or change any app UI the user builds (desktop apps in Tauri, Svelte or React, web pages, HTML mockups) in their house style, the soft dark look of nametag and the Claude desktop app: neutral grays, surfaces told apart by fill, rounded floating panes, compact filled controls. Use this whenever you build a screen, page, component, dialog, settings page or mockup, pick colours, fonts, spacing or corner radii, review or polish a screen, or the user says "make it look like nametag", "redesign", "make it nicer", "more Apple-like", "softer" or "rounder", even if they don't say "design".
 ---
 
-# Design
+# Pebble
 
 The user has one look for everything they build: soft, dark, quiet and rounded, like the Claude desktop app. Every rule in this skill came from a correction they made. Follow it the first time and you save them a round trip.
 
