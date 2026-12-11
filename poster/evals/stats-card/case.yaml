@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stats-card
+expected_outcome: |
+  Renders a PNG stats card for the bot in the Poster style (slanted colour slab, huge condensed uppercase title, a 2x2 headline block in a bento of solid blocks, a yellow target strip), with no white sheet card or grey lipped tiles, and shows the image to the user.
